@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.1 (beta)
+
+Patch: CI dependency updates (GitHub Actions), no behaviour change. Dependabot bumped
+`astral-sh/setup-uv` (6.8.0 → 10.4.0 → 10.4.2), `actions/checkout` (4.4.0 → 7.0.1) and
+`home-assistant/actions/hassfest`. The integration's code, options and entities are unchanged.
+
 ## 0.4.0 (beta)
 
 New read-only sensors from a full read-only survey of the gateway: appliance supply temperature,
