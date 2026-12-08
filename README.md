@@ -7,7 +7,7 @@
 [![Hassfest](https://github.com/baranyit/bosch-compress6000-ha/actions/workflows/hassfest.yml/badge.svg)](https://github.com/baranyit/bosch-compress6000-ha/actions/workflows/hassfest.yml)
 [![HACS validation](https://github.com/baranyit/bosch-compress6000-ha/actions/workflows/hacs.yml/badge.svg)](https://github.com/baranyit/bosch-compress6000-ha/actions/workflows/hacs.yml)
 
-Status: beta (0.4.0, 2026-11-26).
+Status: beta (0.4.1, 2026-12-08).
 
 A custom integration for a Bosch Compress 6000 heat pump behind a Bosch/Buderus KM200-family
 gateway. Local only (encrypted HTTP), no cloud.
